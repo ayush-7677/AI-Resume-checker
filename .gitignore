@@ -1,0 +1,30 @@
+# API keys & environment variables (keeps .env.example visible)
+.env
+.env.*
+!.env.example
+api-keys/
+keys/
+secrets/
+*.key
+*.pem
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+
+# Vite / Frontend build outputs
+dist/
+dist-ssr/
+*.local
+
+# macOS & Editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Logs & strange local files
+*.log
+npm-debug.log*
+Users:.fileloc
