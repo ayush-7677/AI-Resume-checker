@@ -1,12 +1,13 @@
 # API keys & environment variables (keeps .env.example visible)
 .env
 .env.*
-!.env.example
+.env.example
 api-keys/
 keys/
 secrets/
 *.key
 *.pem
+
 
 # Dependencies
 node_modules/
